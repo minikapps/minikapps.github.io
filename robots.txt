@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minikapps.github.io/KimNeTakti/sitemap.xml
